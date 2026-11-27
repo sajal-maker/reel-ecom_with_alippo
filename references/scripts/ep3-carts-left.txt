@@ -1,0 +1,30 @@
+# Episode 3: Sixty thousand rupees left in carts (checkout)
+# Draft v4, 26 Nov 2026: the shorter cut the user dictated. v3 (185 words, 19 lines) is in scripts/discarded/podcast-ep3/.
+# Founder judges, round 4 (this cut): 6, 6.5, 5.5, 6, 5, 6, 6, 6.5, 5.5; average 5.9; none of nine approve (v3: 6.2, two approve). NOT approved by the founders.
+# What changed from v3: her cousin is gone ("So what do I do? Give a discount?"); Alippo says the three reasons in one go, then "I have fixed all three"; the guest checkout doubt is answered by Alippo himself in one sentence; the board is now OLD CART against NEW CART.
+# Kept without being dictated: the one-second "One month later" card (her first line is about this month, so the result needs the gap) and the closing line (the line the founders liked in every round).
+# "I asked a hundred shoppers": the user's wording, asked for twice on 26 Nov 2026. The figures are Baymard's survey, not one Alippo ran; the board's small print still names Baymard.
+# Approved pairs 2 and 15 (cart page; guest checkout), cart count from pair 10. Sources: research/checkout/cart-and-checkout-facts.md
+g: Sixty thousand rupees of my jewellery was left in carts this month. Chosen, and never paid for.
+m: Seven in ten carts end like this.
+g: So what do I do? Give a discount?
+m: A discount makes a broken cart cheaper.
+g: Broken?
+m: [board] I asked a hundred shoppers why they left. Forty said, extra charges at the end. Twenty said, delivery was too slow. Eighteen said, they had to sign up first.
+m: I have fixed all three. Your cart now shows the full cost and the delivery date. And they can buy as a guest, with no sign-up. You still get their number, with the address.
+# [CARD, one second: "One month later"]
+g: So? Did it work?
+m: [tag] Last month, your carts paid you eighteen thousand rupees extra. With no discount.
+m: They were never leaving your jewellery. They were leaving your cart.
+g: Wait. And the ones who still leave?
+m: Next episode.
+
+# BOARD, two faces (the six-cell board was "too cluttered", user, 26 Nov 2026). Stills in podcast-ep3-board/.
+# Face 1, while he says the reasons: WHY THEY LEFT. 40 in 100: extra charges at the end. 20 in 100: delivery too slow. 18 in 100: had to sign up first.
+# Face 2, while he says the fixes: OLD CART | NEW CART. Extra charges at the end | Full cost shown. No delivery date | Delivery date shown. Sign up first | Buy as a guest.
+# Face 3, on the result line (asked for by the user, 26 Nov 2026): ONE MONTH LATER. Two bars to scale, last month and this month; +22% more paid orders; Rs 18,000 extra; no discount; small print "example store".
+# The user said "14%"; the board shows 22%, the sheet's figure (pair 2), which is what Rs 18,000 extra is on her example store.
+# In podcast.py these are POD_BOARD_FACE=C, D and E.
+# small print on face 1: Baymard Institute, US online shoppers who left for a reason, 2026. More than one reason allowed.
+# TAG "example store" on the result line. Story figures: Rs 60,000 left in 31 carts (pair 10's 31 carts) is about Rs 2,000 a cart. The user asked on 26 Nov 2026 for "eighteen thousand rupees extra". For that to match the sheet's 22% more paid orders (pair 2), her example store has about 41 paid orders a month (about Rs 82,000); 22% more is 9 more orders, about Rs 18,000 extra. Her paid figure is never spoken. "This month, twenty-two thousand" was dropped: as a second "extra" it would be 27%, more than the sheet gives. Earlier version (9 paid carts in 40, Rs 18,000 to Rs 22,000) is in the chat of 26 Nov 2026.
+# Still open: whether guest checkout keeps the OTP for cash on delivery; a real store result.

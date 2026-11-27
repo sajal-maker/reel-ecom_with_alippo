@@ -1,0 +1,31 @@
+# Episode 2: Three lakh, stuck in wishlists (retention through WhatsApp automation)
+# Revised after the nine founder judges, round 2; the four changes were accepted by the user on 25 Nov 2026 ("Yes, apply them").
+# Approved pair 4. Sources: research/whatsapp-retention/
+# 25 Nov 2026, after the first cut: the user wanted Alippo to say what the personalised message contains, not only show it ("Everything Alippo mascot would be speaking, I thought"). Lines 6 and 8 changed; approved with "yes".
+# No cold open: the reel opens on the loss. Story figures for the fictional store (140 messages, 9 orders, 13,000 rupees) carry a small on-screen tag "example store".
+g: Three lakh rupees of my jewellery is stuck in my customers' wishlists.
+m: And sitting there, it earns you zero.
+g: But it means people like my jewellery!
+m: It means they are waiting. Nobody told them anything.
+g: So how do I get it out?
+m: One personalised WhatsApp, to each of them. Her name, the piece she saved, and the news: it is back in stock, or you dropped its price.
+# [ON SCREEN while he says it, about 6 seconds: a WhatsApp message with a photo of the earrings: "Meera, the silver jhumkas you saved are back in stock. Only 4 left."]
+g: I can't message each one.
+m: You don't. I do. The minute it happens, she hears about her piece.
+g: Can't I just send everyone one offer?
+m: [board] That is a generic message. A personal one gets four times the clicks.
+g: Clicks are not orders.
+m: [tag] Last week I sent a hundred and forty, to customers who said yes to WhatsApp. Nine ordered. Thirteen thousand rupees.
+g: Thirteen thousand? From wishlists?
+m: From money you called stuck.
+g: Wait. And the customers who saved nothing?
+m: Next episode.
+
+# WHITEBOARD (one measure only: clicks)
+# GENERIC MESSAGE              | PERSONALISED MESSAGE
+# one message, to everyone     | her saved piece; she said yes to WhatsApp
+# 1x clicks                    | 4x clicks
+# small: 2.6 in 100            | small: 11 in 100
+# small line at the bottom: GoKwik, 1,800 Indian brands, 2026
+#
+# Left out on purpose: "6 in 10 block unwanted messages". Her list said yes to WhatsApp, so that survey does not describe it. It can go in the caption.

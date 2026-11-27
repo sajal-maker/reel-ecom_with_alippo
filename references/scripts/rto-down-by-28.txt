@@ -1,0 +1,11 @@
+# RTO down by 28
+g: Alippo! My RTO is down by 20 percent!
+m: 28.
+g: 28?! What did you do?
+m: What we did. Last week: a small fee on cash on delivery, and an OTP before the parcel leaves.
+g: Wait. Did I approve that?
+m: You said "approved". Then you fell asleep.
+g: ...You see that corner? It used to be full. Parcels I packed myself. A thank-you note in every one.
+m: And they came back unopened.
+g: Every week. Now it's getting smaller.
+m: Seven fewer this month. Seven of your notes got read.
